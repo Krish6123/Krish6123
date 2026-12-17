@@ -1,8 +1,8 @@
 # Krishkumar Modiya
 
-B.Tech (ICT) student at **Dhirubhai Ambani University (formerly DA-IICT)**, focused on **backend engineering, systems programming, computer networks, and developer tooling**.
+B.Tech (ICT) student at Dhirubhai Ambani University (formerly DA-IICT), interested in software engineering, backend development, systems programming, and building tools that solve practical problems.
 
-I build software across the stack—from multi-threaded C network services and POSIX IPC simulations to static code-analysis engines and React/TypeScript web applications.
+I enjoy understanding how software works under the hood and building across the stack—from concurrent network services and static code-analysis tools to backend systems and full-stack applications.
 
 ---
 
